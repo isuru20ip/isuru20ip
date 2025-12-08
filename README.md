@@ -44,10 +44,3 @@ Here are a few projects where I've applied my skills:
 
 ---
 
-### 📈 My GitHub Activity
-
-[![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=isuru20ip&show_icons=true&theme=vue)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=isuru20ip&layout=compact&theme=vue)](https://github.com/anuraghazra/github-readme-stats)
-
-<br>
-<br>
